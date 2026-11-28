@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://w5xggmygqrt1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2dbi1"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0.12236, 0.12236, 0.12236, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 4
+
+[node name="ChatbotReply" type="RichTextLabel" unique_id=311241672]
+offset_right = 17.0
+offset_bottom = 16.0
+size_flags_horizontal = 2
+size_flags_stretch_ratio = 4.0
+focus_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_2dbi1")
+bbcode_enabled = true
+fit_content = true
+selection_enabled = true

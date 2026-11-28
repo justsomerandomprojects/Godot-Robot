@@ -1,0 +1,187 @@
+[gd_scene format=3 uid="uid://cohoxpcshkenh"]
+
+[ext_resource type="Script" uid="uid://3qsxjs1rwk4r" path="res://addons/godot_robot/scripts/saved_conv_container.gd" id="1_3vwta"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rca42"]
+content_margin_left = 8.0
+content_margin_top = 4.0
+content_margin_right = 8.0
+content_margin_bottom = 4.0
+bg_color = Color(0.17641911, 0.17641908, 0.17641908, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2rxu8"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.47058824, 0.47058824, 0.47058824, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tc1ko"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.25, 0.25, 0.25, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i2y4b"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.61, 0.61, 0.61, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_42lh3"]
+content_margin_left = 8.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+bg_color = Color(0.22862, 0.22862, 0.22862, 1)
+border_color = Color(0.28175, 0.28175, 0.28175, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 10
+shadow_color = Color(0, 0, 0, 0.005)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n1fms"]
+resource_local_to_scene = true
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.47058824, 0, 0, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sn5qr"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.2509804, 0, 0, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d5tcm"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.8703534, 0.00028296068, 0.00015372962, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uhltw"]
+content_margin_left = 8.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+bg_color = Color(0.502728, 0.17221677, 0.17646435, 1)
+border_color = Color(0.28175, 0.28175, 0.28175, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 10
+shadow_color = Color(0, 0, 0, 0.005)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
+
+[node name="SavedConvContainer" type="ScrollContainer" unique_id=97607585]
+custom_minimum_size = Vector2(0, 32)
+custom_maximum_size = Vector2(-1, 32)
+offset_bottom = 32.0
+size_flags_vertical = 3
+script = ExtResource("1_3vwta")
+
+[node name="SavedConvVBoxContainer" type="VBoxContainer" parent="." unique_id=1825568939]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SavedConv" type="HBoxContainer" parent="SavedConvVBoxContainer" unique_id=554322332]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SavedConvTextEdit" type="TextEdit" parent="SavedConvVBoxContainer/SavedConv" unique_id=1413186016]
+custom_minimum_size = Vector2(-1, -1)
+custom_maximum_size = Vector2(-1, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_rca42")
+placeholder_text = "Saved Conversation"
+autowrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="LoadConvButton" type="Button" parent="SavedConvVBoxContainer/SavedConv" unique_id=1280983344]
+custom_minimum_size = Vector2(24, 24)
+custom_maximum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.07
+tooltip_text = "Load conversation and overwrite current"
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(0.5, 0.5, 0.5, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_2rxu8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tc1ko")
+theme_override_styles/hover = SubResource("StyleBoxFlat_i2y4b")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_42lh3")
+icon_alignment = 1
+
+[node name="DeleteConvButton" type="Button" parent="SavedConvVBoxContainer/SavedConv" unique_id=1835580630]
+custom_minimum_size = Vector2(24, 24)
+custom_maximum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.07
+tooltip_text = "Delete conversation"
+theme_override_colors/icon_normal_color = Color(1, 0, 0, 1)
+theme_override_colors/icon_pressed_color = Color(0.5019608, 0, 0, 1)
+theme_override_colors/icon_disabled_color = Color(0.19489294, 1.17318706e-07, 1.8049032e-08, 0.34901962)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_n1fms")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_sn5qr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d5tcm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_uhltw")
+icon_alignment = 1
+
+[connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]
+[connection signal="caret_changed" from="SavedConvVBoxContainer/SavedConv/SavedConvTextEdit" to="." method="_on_caret_changed"]
+[connection signal="text_changed" from="SavedConvVBoxContainer/SavedConv/SavedConvTextEdit" to="." method="_on_conv_text_changed"]
+[connection signal="text_set" from="SavedConvVBoxContainer/SavedConv/SavedConvTextEdit" to="." method="_on_conv_text_set"]
+[connection signal="pressed" from="SavedConvVBoxContainer/SavedConv/LoadConvButton" to="." method="_on_load_pressed"]
+[connection signal="pressed" from="SavedConvVBoxContainer/SavedConv/DeleteConvButton" to="." method="_on_delete_pressed"]
